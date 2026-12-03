@@ -155,6 +155,12 @@
                   "value": null,
                   "description": "Indicates whether the website availability and WHOIS data should be included in the validation response.",
                   "disabled": true
+                },
+                {
+                  "key": "await",
+                  "value": null,
+                  "description": "Only with domain_info=true. Waits for the domain checks to finish; can add up to about 30 seconds. (optional parameter)",
+                  "disabled": true
                 }
               ]
             },
